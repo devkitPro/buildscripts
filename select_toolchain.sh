@@ -42,7 +42,7 @@ case "$VERSION" in
     target=arm-none-eabi
     toolchain=DEVKITARM
     _prefix=devkitarm
-    _toolchain_options='--with-march=armv4t --enable-interwork --enable-multilib --with-pkgversion="devkitARM"'
+    _toolchain_options='--with-arch=armv4t --enable-interwork --enable-multilib --with-pkgversion="devkitARM"'
     _rules_ver=${DKARM_RULES_VER}
     _crtls_ver=${DKARM_CRTLS_VER}
   ;;
@@ -78,7 +78,7 @@ case "$VERSION" in
     target=aarch64-none-elf
     toolchain=DEVKITA64
     _prefix=devkita64
-    _toolchain_options='--with-march=armv8 --enable-multilib --with-pkgversion="devkitA64"'
+    _toolchain_options='--with-arch=armv8-a --enable-multilib --with-pkgversion="devkitA64"'
     _rules_ver=${DKA64_RULES_VER}
     _crtls_ver=${DKA64_CRTLS_VER}
   ;;
