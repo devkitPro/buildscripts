@@ -19,7 +19,7 @@ unset CXX
 mkdir -p ${BUILDDIR}/$target/newlib
 cd ${BUILDDIR}/$target/newlib
 
-_target_cflags="-O2 -ffunction-sections -fdata-sections"
+_target_cflags="${EXTRA_FLAGS_FOR_TARGET} -O2 -ffunction-sections -fdata-sections"
 
 if [ $VERSION -eq 2 ]; then
 	_target_cflags="${_target_cflags} -DCUSTOM_MALLOC_LOCK"

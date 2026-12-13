@@ -81,5 +81,6 @@ case "$VERSION" in
     _toolchain_options='--with-arch=armv8-a --enable-multilib --with-pkgversion="devkitA64"'
     _rules_ver=${DKA64_RULES_VER}
     _crtls_ver=${DKA64_CRTLS_VER}
+    EXTRA_FLAGS_FOR_TARGET="-fPIC"
   ;;
 esac
